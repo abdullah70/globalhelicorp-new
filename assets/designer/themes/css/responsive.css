@@ -1,0 +1,320 @@
+
+@media all and (min-width: 1024px) and (max-width: 1123px) {
+.header-container {padding: 25px 15px;height: 170px;background-size: cover;}
+.nav-sec {width: 100%;float: left;padding: 15px 0 0;}
+.menu-btn ul li:last-child {margin: 0;}
+.nav-sec ul li {float: none;margin: 0 10px;}
+.banner_container {height:auto;}
+.slider_sec img {height:auto;}
+.banner_container .owl-dots {display: none;}
+.banner_container h2 {font-size: 30px;bottom: 10%;}
+.customer-focus {padding: 50px 0 60px;}
+.customer-focus-box h3 {font-size:32px;}
+.glance-container {padding: 50px 0 50px;}
+.glance-box ul li {margin: 30px 0 0;}
+.glance-box ul li h3 {font-size:60px;}
+.glance-box h3 {font-size:35px;}
+.service-shade span {font-size:25px;}
+.safety-container {margin: 40px 0 0 0;height: 470px;}
+.safe-box h3 {font-size:50px;}
+.safe-box span {margin: 20px 0 25px;}
+.ourfleet-container {margin: 50px 0 90px;}
+.inner ul li h4 {font-size: 30px;}
+.inner {padding: 0 0 50px;}
+.inner ul li span {font-size:14px;}
+.investor-container {padding: 50px 0 20px;    height: auto;}
+.investor-left {width:30%;}
+.investor-mid {width:35%;}
+.latest-container {margin: 50px 0 50px;}
+.footer-logo {margin: 40px 0 40px;}
+.footer-logo .owl-nav {display:none;}
+.latest-content {padding: 0 0 25px 25px;}
+.latest-content h4 {padding: 5px 5% 15px 0;}
+.Careers-content {padding: 0 0 20px 25px;}
+.contact-sec ul li {padding: 0 25px 0 25px;}
+.footer-container {padding: 0 15px 30px;}
+.contact-sec ul li {min-height: 230px;}
+.latest-top:last-child {padding: 20px 15px 10px;}
+.banner_container.inside h2 {left: 15px;width: 100%;text-align: left;transform: none;-webkit-transform: none;text-shadow: 0 2px 4px #333;}
+.header-container.active-hdr {padding:20px 15px 15px;}
+.ourfleet-content ul li h3 {font-size:30px;}
+.banner-home {height:auto;}
+.banner-home .owl-carousel .item img {height:auto;}
+.header-container.active-hdr .nav-sec {width: 100%;padding: 10px 0 0;}
+.glance-box a {margin: 55% 0 0;}
+.container-inner {padding:0 15px;}
+.investor-mid ul li {padding:20px 0;}
+.investor-right ul li {padding: 16px 0;}
+.linkedin-box p {margin: 10px 0 0;} 
+.footer-logo ul li img {width: 100%;}
+.footer-logo ul li {display: inline-block;margin: 0 0;width: 18%;}
+.ourservices-menu.quarterly ul {width: 100%;}
+.ourservices-menu ul {text-align: center;width: 692px;margin: 0 auto 40px;border: 0;border-radius: 0;overflow: visible;padding: 0;}
+.ourservices-menu ul li {display: inline-block;border: 1px solid #e1e1e1;padding: 5px;border-radius: 50px;margin: 0 5px 10px;}
+.report-sec ul li {margin: 0 8px 16px;}
+.Corporate-sec ul li {width: 23.9%;}
+.contact-container {margin: 40px 0 0;}
+.ourservices-menu.team ul {width: 575px;}
+.ourservices-menu.safety ul {width: 365px;}
+}
+
+@media all and (min-width: 768px) and (max-width: 1023px) {
+.header-container {padding: 25px 15px;height: 134px;background-size: cover;}
+.nav-sec {width: 100%;float: left;padding: 15px 0 0;}
+.menu-btn ul li:last-child {margin: 0;}
+.nav-sec ul li {float: left;margin: 0 11px 0 0;}
+.banner_container {height:auto;}
+.slider_sec img {height:auto;}
+.banner_container .owl-dots {display: none;}
+.banner_container h2 {font-size: 30px;bottom: 10%;}
+.customer-focus {padding: 50px 0 60px;}
+.customer-focus-box h3 {font-size:25px;}
+.glance-container {padding: 50px 0 50px;}
+.glance-box ul li {margin: 30px 0 0;}
+.glance-box ul li h3 {font-size:60px;}
+.glance-box h3 {font-size:35px;}
+.service-shade span {font-size:25px;}
+.safety-container {margin:0;height: 370px;}
+.safe-box h3 {font-size:50px;}
+.safe-box span {margin: 20px 0 25px;}
+.ourfleet-container {margin: 50px 0 100px;}
+.inner ul li h4 {font-size: 20px;}
+.inner {padding: 0 0 50px;}
+.inner ul li span {font-size:10px;}
+.investor-container {padding: 50px 0 20px;height: auto;}
+.investor-left {width:30%;}
+.investor-mid {width:35%;}
+.latest-container {margin:0;}
+.footer-logo {margin: 35px 0 30px;}
+.footer-logo .owl-nav {display:none;}
+.latest-content {padding: 0 0 25px 25px;}
+.latest-content h4 {padding: 5px 5% 15px 0;}
+.Careers-content {padding: 0 0 20px 25px;}
+.contact-sec ul li {padding: 0 25px 0 25px;}
+.footer-container {padding: 0 15px 30px;}
+.contact-sec ul li {min-height: 230px;}
+.Fleet-slider .owl-nav {display: none;}
+.header-container.active-hdr {padding:20px 15px 15px;}
+.whoweare-sec {padding:0;}
+.whoweare-sec h3 {font-size:45px;}
+.whoweare-sec p {margin: 25px 0;}
+.glance-image img {max-width: 55%;}
+.safe-container ul li h2 {font-size:45px;}
+.glance-image {min-height: 140px;}
+.history-section {margin:0;}
+.banner_container.inside h2 {left: 15px;width: 100%;text-align: left;transform: none;-webkit-transform: none;text-shadow: 0 2px 4px #333;}
+.ourfleet-content ul li h3 {font-size:25px;}
+.contact-container {margin:0;}
+.contact-container h5 {font-size: 25px;line-height: 38px;}
+.contact-container ul {margin: 0;}
+.contact-container ul li {width: 33.3%;float: left;padding: 30px 15px;border-right: 1px solid #cfcfcf;min-height: 485px;}
+.header-container.active-hdr .nav-sec {width: 100%;}
+.header-container.active-hdr .nav-sec ul li a {font-size:13px;}
+.header-container.active-hdr .logo-box {width: 20%;}
+.banner-home {height:auto;}
+.banner-home .owl-carousel .item img {height:auto;}
+.nav-sec ul li a {font-size:13px;}
+.glance-box ul li h4 {font-size:16px;}
+.glance-box a {width: 305px; margin: 65% 0 0;}
+.container-inner {padding: 0 15px;}
+.investor-sec h3 {font-size:35px;}
+.investor-left h4 {font-size:20px;}
+.investor-mid h4 {font-size:20px;}
+.investor-right h4 {font-size:18px;}
+.latest-box {width:100%;}
+.latest-box:last-child {width:100%;}
+.footer-logo ul li img {width: 100%;}
+.footer-logo ul li {display: inline-block;margin: 0 0;width: 18%;}
+.team-graph ul li {display: inline-block;width: 31.4%;border: 1px solid #dadada;margin: 0 5px 10px;padding: 20px;min-height: 155px;}
+.team-graph ul li .team-logo {width:20%;}
+.team-graph ul li .team-content {width:80%;}
+.team-inside {width: 100%;float: left;background: none;margin: 0 0 12px;}
+.team-inside:last-child {padding:0;}
+.team-graph.team-box li {min-height:205px;}
+.team-graph ul li {display: inline-block;width: 31.4%;border: 1px solid #dadada;margin: 0px 6px 20px;padding: 20px;
+min-height: 150px;}
+.team-graph.team-box li {min-height:155px;}
+.ourservices-menu.quarterly ul {width: 100%;}
+.ourservices-menu ul {text-align: center;width: 692px;margin: 0 auto 40px;border: 0;border-radius: 0;overflow: visible;padding: 0;}
+.ourservices-menu ul li {display: inline-block;border: 1px solid #e1e1e1;padding: 5px;border-radius: 50px;margin: 0 5px 10px;}
+.report-sec ul li {width: 30.5%;}
+.Corporate-sec ul li {width: 31.7%; min-height: 175px;}
+.oil-gas-content h3 {font-size:35px;}
+.services-outer {padding: 60px 0 80px;}
+.latest-outer {padding: 60px 0 80px;}
+.ourservices-menu.team ul {width: 575px;}
+.ourservices-menu.safety ul {width: 365px;}
+
+}
+
+@media all and (min-width: 320px) and (max-width: 767px) {
+.header-container {padding:10px;height: 50px;background-size: cover;}
+.logo-box {width:40%;padding: 4px 0 0;}
+.menu-btn {width:45%; float:left;padding: 0;}
+.menu-btn ul li:last-child {margin: 0;}
+.menu-btn ul li .book-btn {width: 100px;height: 30px;line-height: 30px;font-size: 12px;}
+.mobile-trigger {width: 25px;float: right;margin: 6px 0 0;display: block;}
+.logo-box img {width: 100px; display:block;}
+.nav-sec { width: 100% !important;float: left;padding: 50px 15px 0 !important;position: absolute;top: 0;left: -100%;background: #0451a5;height: 100vh;transition: all 0.3s ease-in;}
+.nav-sec.active {left:0;}
+.close-menu {position: absolute;top: 15px;right: 15px;display:block;}
+.nav-sec ul li {float: left;margin: 0 0 15px;width: 100%;}
+.nav-sec ul li a {font-size:18px; color:#fff;}
+.slider_sec img {height:auto;}
+.banner_container {height:auto;}
+.banner_container h2 {font-size:20px;margin: 15px 0 0;}
+.banner_container .owl-dots {display: none;}
+.customer-focus {padding: 40px 0 40px;margin: 0 0 0;}
+.customer-focus-box h3 {font-size:25px; line-height:36px;}
+.customer-focus-box p {font-size:16px; line-height:26px;}
+.glance-container {padding:40px 0;}
+.glance-box {width:100%;}
+.glance-box h3 {font-size:30px; text-align:center;}
+.glance-box ul li {width: 100%;float: left;margin: 35px 0 0;}
+.glance-box ul li h3 {font-size: 60px;text-align: left;}
+.glance-box ul li h3 sup {left: 38%;}
+.glance-box a {float:left;margin: 10% 0 0;width:100%; height:50px; line-height:50px;}
+.services-container {margin:0;}
+.services-container h3 {font-size:30px; margin:0 0 20px;}
+.services-left {width:100%; margin:0 0 5px;}
+.services-right {width:100%;}
+.service-shade span {font-size:20px;}
+.service-shade {padding: 0 0 15px 15px;}
+.safety-container {margin:0;height: 285px;}
+.safe-box h3 {font-size: 25px;text-shadow: 0 3px 2px #333;}
+.safe-box {padding:0 15px;}
+.safe-box span {font-size: 18px;margin: 18px 0 20px;text-shadow: 0 3px 2px #333;}
+.tab-menu {width: 280px; margin: 20px auto 25px;}
+.tab-menu ul li a.active {padding: 0 15px;}
+.tab-menu ul li a {font-size: 14px;}
+.tab-teaser h2 {font-size:24px;}
+.tab-teaser h5 {font-size:14px;}
+.Fleet-slider .item img {margin: 50px 0 0;}
+.inner ul li h4 {font-size:28px;}
+.inner ul li span {font-size:15px;}
+.inner ul li {display: block;margin: 0 0 10px;}
+.ourfleet-container .Technical-btn {padding:0 15px;}
+.ourfleet-container .Technical-btn li {display: block;margin: 0 0 10px;}
+.ourfleet-container {margin: 40px 0 40px;}
+.ourfleet-container h3 {font-size:30px;}
+.investor-container {padding: 40px 0 40px;height: auto;}
+.investor-sec h3 {margin: 0 0 20px;text-align: center;margin: 0 0 20px;text-align: center; font-size:30px;}
+.investor-left {width:100%}
+.investor-mid {width:100%;padding: 0;}
+.investor-mid ul {width: 100%;}
+.investor-mid ul li {padding: 15px 0;}
+.investor-right {width: 100%;float: left;margin: 40px 0 0;padding: 0;}
+.investor-right h4 {margin: 0 0 10px;font-size: 20px;}
+.investor-mid h4 {margin: 0 0 10px;font-size: 20px;}
+.latest-container {margin:0;}
+.latest-container h3 {font-size:30px;}
+.latest-container span {margin: 10px 0 25px;}
+.latest-box {width:100%;margin: 0 0 5px;}
+.latest-box :last-child {margin:0;}
+.latest-content {padding: 0 0 25px 25px;}
+.latest-content h4 {display: block;font-size: 18px;color: #fff;font-weight: 600;text-transform: uppercase;text-align: left;line-height: 25px;padding: 5px 5% 15px 0;text-shadow: 0 3px 2px #333;}
+.latest-content a {width: 130px;height: 40px;line-height: 40px;font-size: 14px;}
+.latest-box:last-child {width: 100%;}
+.Careers-content {padding: 0 0 25px 25px;}
+.Careers-content h4 {font-size:25px;}
+.Careers-content p {font-size:14px; line-height:18px;}
+.latest-top:last-child {padding: 20px;}
+.footer-logo {margin:25px 0 20px;}
+.footer-logo .owl-nav {display:none;}
+.footer-container {padding: 0 15px 25px;}
+.contact-sec ul li {width: 100%;float: left;border-right: 0;min-height: auto;border-bottom: 1px solid #b7b7b7;padding: 0 0 15px;margin: 0 0 20px;}
+.contact-sec {margin: 0 0 20px;}
+.copyright-sec span {float: right;margin: 15px 0 0;}
+.header-container.active-hdr {padding:10px;}
+.tab-menu ul li a.active:before {left: 15px;}
+.copyright-sec p {text-align:center;}
+.contact-sec ul li h4 {text-align:center;}
+.contact-sec ul li p {text-align:center;}
+.investor-left ul li h3 {text-align:left;}
+.investor-left h4 {font-size:20px;}
+.Fleet-slider .owl-nav {display: none;}
+.whoweare-sec {padding:0;}
+.whoweare-sec h3 {font-size:40px; text-align:center;}
+.whoweare-sec p {font-size: 18px;line-height: 32px;margin: 20px 0;text-align: center;}
+.safe-container {margin: 40px 0 0;}
+.safe-container h3 {font-size: 35px;text-align: center;}
+.safe-content {width: 100%;float: left;padding: 0;}
+.safe-content p {margin: 20px 0 0 0;font-size: 18px;text-align: center; font-weight:300; line-height:32px;}
+.safe-content:last-child {padding: 0;}
+.safe-container ul li {width: 100%;margin: 35px 0 0;}
+.glance-image {width: 100%;float: left;margin: 25px 0 10px;min-height: auto;}
+.history-section {padding: 40px 0 50px;margin:0;}
+.ourfleet-detail-container {margin:0;}
+.ourfleet-content {padding: 25px 15px 25px;}
+.ourfleet-content h4 {font-size: 30px;margin: 0 0 10px; line-height: 35px;}
+.ourfleet-content ul li label {width: 60%;}
+.ourfleet-content ul li h3 {width: 40%; font-size: 25px;}
+.ourfleet-content a {width:100%;}
+.ourfleet-sec {margin: 0 0 25px;}
+.contact-container {margin: 0;}
+.contact-container h5 {font-size: 23px;line-height: 36px;text-align: center;}
+.contact-container ul li {width: 100%;float: left;padding: 30px;border-right: 0;min-height: auto;border-bottom: 1px solid #cfcfcf;}
+.banner-home {height:auto;}
+.banner-home .owl-carousel .item img {height:auto;}
+.nav-sec ul {text-align:left;}
+.container-inner {padding:0 15px;}
+.safe-box a {height:50px; line-height:50px;}
+.inner-testimonials {transform: none;-webkit-transform: none;}
+.custome_slide.owl-carousel .owl-item.active.center {transform: none;-webkit-transform: none;}
+.custome_slide.owl-carousel .owl-item.active.center .main-reviewimage {padding:0;}
+.test_img {height:430px;}
+.Fleet-slider .owl-item.active .inner {padding: 20px 0 0;}
+.Fleet-slider .owl-carousel .owl-nav {margin:0;}
+.test_img {margin-top:0;}
+.ourfleet-container .Technical-btn li a {height:50px; line-height:50px;}
+.investor-right ul li {padding:10px 0;}
+.header-container.active-hdr .logo-box {width: 40%;}
+.ourservices-menu.team ul {width: 100%;}
+.ourservices-menu {margin: 0;}
+.ourservices-menu ul {text-align: center;width: 100%;margin: 0 auto 35px;border: 0;border-radius: 50px;overflow: visible;padding: 0;}
+.ourservices-menu ul li {display: inline-block;border: 1px solid #e1e1e1;padding: 5px;border-radius: 50px;width: 100%;margin: 0 0 5px;}
+.team-graph ul li {width: 100%;margin: 0 0 10px;}
+.team-graph ul li .team-logo {width:20%;}
+.team-graph ul li .team-content {width:80%;}
+.team-graph ul li .team-content h5 {font-size:16px;}
+.team-graph ul li span {font-size:15px;}
+.team-graph.team-box li {width: 100%;min-height: auto;}
+.team-inside {width: 100%;float: left;background: none;margin: 0 0 12px;}
+.team-inside:last-child {padding:0;}
+.oil-gas-content h3 {font-size:26px; text-align:center; line-height:40px;}
+.oil-gas-content p {font-size: 16px;line-height: 28px;margin: 20px 0 0;text-align: center;}
+.oil-gas-content h5 {text-align:center;}
+.oil-gas-content h4 {text-align:center;}
+.ourservices-menu.safety ul {width: 100%;}
+.oil-gas-content .download-btn {margin: 20px auto 0;}
+.report-sec ul li {width: 100%;margin: 0 0 20px;height: auto !important;}
+.news-ltr .cntnt ul li {width:100%;border-bottom: 1px solid #e1e1e1; border-right: 0;}
+.news-ltr .cntnt ul li a p {text-align:left;}
+.Corporate-sec ul li {width:100%;}
+.Corporate-sec h6 {text-align:center;}
+.Corporate-sec .pdf {margin: 25px auto 0;}
+.investor-left ul li h3 {font-size: 35px;}
+.history-section h3 {font-size: 35px;}
+.services-outer {padding: 45px 0 50px;}
+.latest-outer {padding: 45px 0 50px;}
+.common-inner {padding: 30px 15px 50px;}
+.ourservices-menu.quarterly ul li a {font-size:16px;}
+.ourservices-menu.quarterly ul li a.active {float:left;}
+.contact-container ul {margin:0;}
+.ourservices-menu ul li a {font-size:16px;}
+.ourservices-menu ul li a.active {float:left; width:100%;}
+.tab-menu ul li a {height:45px; line-height:45px;}
+.tab-menu ul li a.active:before {top:11px;}
+.nav-sec ul li a:hover {color:#fff;}
+.team-graph ul li.big-box {width: 100%;}
+.oil-gas-content ul li {font-size:16px;}
+.oil-gas-content.news {width:100%; padding:0;}
+.news-image {width: 100%;float: left;padding: 15px 0 0 0;}
+.oil-gas-content.news h3 {font-size:25px; line-height:40px;}
+.investor-container-outer {padding:50px 0 0;}
+.services-right img {min-height:auto;}
+.news-ltr .divRow .top {font-size:18px; padding:13px 40px 14px 20px;}
+
+
+}
+
