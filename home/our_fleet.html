@@ -4,8 +4,9 @@
 <!-- Mirrored from https://globalhelicorp.com/home/our_fleet by HTTrack Website Copier/3.x [XR&CO], Thu, 08 Oct 2026 09:24:55 GMT -->
 <!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
 <head>
-<title>Global Vectra</title>
+<title>Our Fleet | Global Vectra Helicorp</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Global Vectra Helicorp fleet: Leonardo AW139 and AW169, Bell B412EP, and Airbus H130T2 and H125B3 helicopters.">
 <link rel="icon" href="../assets/designer/themes/images/favicon.png" type="image/gif" sizes="16x16">
 <link rel="stylesheet" href="../assets/designer/themes/css/bootstrap.css">
 <link rel="stylesheet" href="../assets/designer/themes/css/style.css">
@@ -44,6 +45,27 @@ gtag('js', new Date());
 gtag('config', 'G-3YXLE5DMYG');
 </script>
 
+<style>
+/* Fleet page: uniform image frames and fallbacks for aircraft without a photo in the repo */
+.ourfleet-detail-container .ourfleet-sec-img {aspect-ratio: 16 / 9; background: #eef2f7;}
+.ourfleet-detail-container .ourfleet-sec-img img {display: block; width: 100%; height: 100%; object-fit: cover;}
+.ourfleet-detail-container .ourfleet-sec-img img.is-cutout {object-fit: contain; padding: 6% 8%;}
+.ourfleet-placeholder {display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; width: 100%; height: 100%; padding: 30px 35px; background: #0451a5; color: #fff;}
+.ourfleet-placeholder span {font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85;}
+.ourfleet-placeholder strong {font-size: 64px; line-height: 1; font-weight: 700;}
+.ourfleet-placeholder em {font-style: normal; font-size: 14px; opacity: 0.75;}
+.ourfleet-detail-container .row {display: flex; flex-wrap: wrap;}
+.ourfleet-detail-container .row > [class*="col-"] {display: flex;}
+.ourfleet-detail-container .row > [class*="col-"]:empty {display: none;}
+.ourfleet-detail-container .ourfleet-sec {display: flex; flex-direction: column;}
+.ourfleet-detail-container .ourfleet-content {flex: 1; padding-bottom: 20px;}
+.ourfleet-detail-container .ourfleet-content ul {margin-bottom: 0;}
+@media (max-width: 767px) {
+	.ourfleet-placeholder strong {font-size: 44px;}
+	.ourfleet-detail-container .row > [class*="col-"] {width: 100%;}
+}
+</style>
+
 </head><body>
 <div class="main">
 <div class="header-container">
@@ -76,7 +98,7 @@ gtag('config', 'G-3YXLE5DMYG');
 	</div>
 </div><div class="banner_container inside">
 
-	<img src="../uploaded_files/page_image/Our-FleetgicRXuOen3.png">
+	<img src="../assets/designer/themes/images/glance-bg.jpg" alt="">
 	
   	<h2>Our Fleet</h2>
  
@@ -95,7 +117,7 @@ gtag('config', 'G-3YXLE5DMYG');
 							<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
 								<div class="ourfleet-sec moveUp">
 									<div class="ourfleet-sec-img">
-										<img src="../assets/designer/themes/images/ourfleet01-new.jpg">
+										<img src="../assets/designer/themes/images/slider02.jpg" alt="Leonardo AW139 helicopter on the apron">
 									</div>
 									<div class="ourfleet-content">
 										<h4>Leonardo Helicopters</h4>
@@ -112,7 +134,7 @@ gtag('config', 'G-3YXLE5DMYG');
 							<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
 								<div class="ourfleet-sec moveUp">
 									<div class="ourfleet-sec-img">
-										<img src="../assets/designer/themes/images/ourfleet02.jpg">
+										<img class="is-cutout" src="../assets/designer/themes/images/fleet01.png" alt="Bell 412EP helicopter">
 									</div>
 									<div class="ourfleet-content">
 										<h4>BELL TEXTRON</h4>
@@ -131,7 +153,11 @@ gtag('config', 'G-3YXLE5DMYG');
 							<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
 								<div class="ourfleet-sec moveUp">
 									<div class="ourfleet-sec-img">
-										<img src="../assets/designer/themes/images/ourfleet03.jpg">
+										<div class="ourfleet-placeholder" role="img" aria-label="Leonardo AW169, photograph not available">
+											<span>Leonardo Helicopters</span>
+											<strong>AW169</strong>
+											<em>Photograph coming soon</em>
+										</div>
 									</div>
 									<div class="ourfleet-content">
 										<h4>Leonardo Helicopters</h4>
@@ -146,7 +172,7 @@ gtag('config', 'G-3YXLE5DMYG');
 							<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
 								<div class="ourfleet-sec moveUp">
 									<div class="ourfleet-sec-img">
-										<img src="../assets/designer/themes/images/airbus-H130.jpg">
+										<img src="../assets/designer/themes/images/slider01.jpg" alt="Airbus H130T2 helicopter in flight over terraced hills">
 									</div>
 									<div class="ourfleet-content">
 										<h4>AIRBUS  HELICOPTERS</h4>
@@ -165,7 +191,11 @@ gtag('config', 'G-3YXLE5DMYG');
 							<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
 								<div class="ourfleet-sec moveUp">
 									<div class="ourfleet-sec-img">
-										<img src="../assets/designer/themes/images/Airbus-H125B3.jpg">
+										<div class="ourfleet-placeholder" role="img" aria-label="Airbus H125B3, photograph not available">
+											<span>Airbus Helicopters</span>
+											<strong>H125B3</strong>
+											<em>Photograph coming soon</em>
+										</div>
 									</div>
 									<div class="ourfleet-content">
 										<h4>Airbus Helicopters</h4>
@@ -177,9 +207,7 @@ gtag('config', 'G-3YXLE5DMYG');
 									</div>
 								</div>
 							</div>
-							<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
-								
-							</div>
+							<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12"></div>
 						</div>
 							
 							
