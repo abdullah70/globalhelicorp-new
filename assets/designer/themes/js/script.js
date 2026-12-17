@@ -1,3 +1,11 @@
+// Capture phase on document so image errors that fire before DOM ready are still caught
+document.addEventListener('error', function (e) {
+	var img = e.target;
+	if (img.tagName === 'IMG' && img.closest('.banner_container.inside')) {
+		img.classList.add('banner-img-missing');
+	}
+}, true);
+
 $(document).ready(function() {
 
 
