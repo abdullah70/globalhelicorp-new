@@ -272,8 +272,10 @@ sup{font-size:10px;margin-left:2px;}
 
 
 /*about us page css*/
-.banner_container.inside {height:auto;}
-.banner_container.inside img {width: 100%;}
+/* Inner banners reserve at least the absolutely-positioned header's height so content (e.g. tab menus) never slides under it when a banner image is missing or short */
+.banner_container.inside {height:auto;min-height:380px;background:#0451a5;overflow:hidden;}
+.banner_container.inside img {width: 100%;display:block;min-height:inherit;object-fit:cover;}
+.banner_container.inside img.banner-img-missing {display:none;}
 .banner_container.inside h2 {left: 50%;width: 1158px;text-align: left;transform: translate(-50%, 0);-webkit-transform: translate(-50%, 0);text-shadow: 0 2px 4px #333;position: absolute;bottom: 40px;color: #fff;}
 .whoweare-sec {width: 100%;float: left;padding:0;}
 .whoweare-sec h3 {font-size:55px; color:#0451a5; font-weight:600; text-transform:uppercase;}
